@@ -140,6 +140,10 @@ h1 {
   gap: 14px;
 }
 
+.actions.single {
+  width: 100%;
+}
+
 .btn {
   display: flex;
   align-items: center;
@@ -166,12 +170,6 @@ h1 {
   color: #161006;
   background: linear-gradient(135deg, #fff0aa 0%, #d6ad45 46%, #9f7420 100%);
   box-shadow: 0 14px 30px rgba(214, 173, 69, 0.24);
-}
-
-.btn.secondary {
-  color: #f8df8a;
-  background: rgba(255, 255, 255, 0.055);
-  border: 1px solid rgba(214, 173, 69, 0.38);
 }
 
 .status {
